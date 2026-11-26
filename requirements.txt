@@ -1,0 +1,7 @@
+# Dipilih untuk Python 3.12 pada Streamlit Community Cloud
+streamlit==1.50.0
+opencv-python-headless==4.11.0.86
+numpy==1.26.4
+matplotlib==3.9.4
+pandas==2.2.3
+imageio-ffmpeg==0.6.0
